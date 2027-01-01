@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Jayadeep Karanam, B.Tech Computer Science and IoT">
+<img src="./gemini-svg.svg" width="100%" alt="Jayadeep Karanam, B.Tech Computer Science and IoT">
 
 <br/>
 
