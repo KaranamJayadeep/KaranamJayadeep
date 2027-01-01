@@ -71,13 +71,7 @@
 
 <div align="center">
 
-### `04` // Activity & Highlights
 
-- **Primary repo:** [KaranamJayadeep/HealthSync](https://github.com/KaranamJayadeep/HealthSync)
-- **Portfolio:** [jd-portfolio-jade-tau.vercel.app](https://jd-portfolio-jade-tau.vercel.app)
-- **Contribution graph:** Open your [GitHub profile](https://github.com/KaranamJayadeep) for live commit & PR history
-
-<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:6366f1,100:a855f7&height=90&section=footer" width="100%" />
 
