@@ -71,10 +71,11 @@
 
 <div align="center">
 
-### `04` // Live GitHub Activity
+### `04` // Activity & Highlights
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KaranamJayadeep&show_icons=true&bg_color=050816&title_color=22d3ee&text_color=cbd5e1&icon_color=a855f7&border_color=1e293b&border_radius=12" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranamJayadeep&layout=compact&bg_color=050816&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b&border_radius=12" />
+- **Primary repo:** [KaranamJayadeep/HealthSync](https://github.com/KaranamJayadeep/HealthSync)
+- **Portfolio:** [jd-portfolio-jade-tau.vercel.app](https://jd-portfolio-jade-tau.vercel.app)
+- **Contribution graph:** Open your [GitHub profile](https://github.com/KaranamJayadeep) for live commit & PR history
 
 <br/><br/>
 
